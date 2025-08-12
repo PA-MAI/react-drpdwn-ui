@@ -1,7 +1,7 @@
 {
   "name": "react-drpdwn-ui",
   "private": false,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "A simple and reusable dropdown UI component for selecting states or departments in React applications.",
   "author": "PA-MAI",
   "license": "UNLICENSED",
@@ -57,7 +57,7 @@
   },
   "devDependencies": {
     "@eslint/js": "9.30.1",
-    "@types/node": "20.19.9",
+    "@types/node": "20.19.4",
     "@types/react": "19.1.8",
     "@types/react-dom": "19.1.6",
     "@vitejs/plugin-react": "4.6.0",

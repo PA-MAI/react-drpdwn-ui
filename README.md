@@ -1,7 +1,9 @@
+[![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/uses-css.svg)](https://forthebadge.com)
+
 # Project #14 OCR — Build a Library for Any React Project
 
 - **Name**: `react-drpdwn-ui`  
-- **Version**: `1.0.4`  
+- **Version**: `1.0.5`  
 - **Author**: Pa-Mai
 
 ---
@@ -23,7 +25,7 @@ This documentation highlights the most important elements to **install** and to 
 ## Install the library
 
 ```bash
-npm install react-drpdwn-ui
+npm install --save react-drpdwn-ui
 ```
 
 ---
@@ -104,7 +106,7 @@ const departmentOptions = departments.map((d) => ({
 
 ---
 
-## 📘 `<Dropdown />` Component API
+## `<Dropdown />` Component API
 
 The `Dropdown` component is a reusable input for selecting an option from a list.
 
